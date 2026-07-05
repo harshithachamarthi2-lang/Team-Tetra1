@@ -1,0 +1,6 @@
+{
+  "name": "Sri Vasavi Kirana and General Stores",
+  "description": "Smart inventory management, multi-lingual checkout, digital receipt generator, and an AI customer assistant for a modern Indian retail shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
